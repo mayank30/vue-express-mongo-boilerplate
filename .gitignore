@@ -68,3 +68,4 @@ typings
 # IDEA
 .idea
 *.iml
+config.bat
